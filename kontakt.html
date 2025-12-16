@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакт | VW Golf BG</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            background-image: linear-gradient( rgba(0,0,0,0.45), rgba(0,0,0,0.45) ), url("az.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* ===== HEADER ===== */
+        .shapka {
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo_tekst {
+            font-weight: bold;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        .glavno_menu {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+            align-items: center;
+        }
+
+            .glavno_menu a {
+                text-decoration: none;
+                color: #333;
+                font-size: 14px;
+                padding: 6px;
+                border-radius: 4px;
+            }
+
+                .glavno_menu a:hover {
+                    background: #f2f2f2;
+                }
+
+        /* ===== CONTACT PAGE ===== */
+        .kontakt_stranica {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px 25px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 14px;
+        }
+
+            .kontakt_stranica h1 {
+                font-size: 24px;
+                margin-bottom: 10px;
+            }
+
+            .kontakt_stranica p {
+                font-size: 14px;
+                margin-bottom: 16px;
+                line-height: 1.6;
+            }
+
+        .forma_kontakt {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+            .forma_kontakt label {
+                font-size: 13px;
+                margin-bottom: 4px;
+                display: block;
+            }
+
+            .forma_kontakt input,
+            .forma_kontakt textarea {
+                width: 100%;
+                padding: 8px;
+                border-radius: 6px;
+                border: 1px solid #ccc;
+                font-size: 13px;
+            }
+
+            .forma_kontakt textarea {
+                min-height: 100px;
+            }
+
+            .forma_kontakt button {
+                grid-column: 1 / -1;
+                margin-top: 10px;
+                padding: 10px;
+                border-radius: 30px;
+                border: none;
+                background: #007bff;
+                color: #fff;
+                font-size: 14px;
+                cursor: pointer;
+            }
+
+                .forma_kontakt button:hover {
+                    background: #005fcc;
+                }
+
+        /* ===== VIDEO ===== */
+        .video_sekciq {
+            margin-top: 25px;
+            padding: 18px;
+            border-radius: 12px;
+            text-align: center;
+            background: #fff;
+            border: 1px dashed #ccc;
+        }
+
+            .video_sekciq h2 {
+                font-size: 18px;
+                margin-bottom: 6px;
+            }
+
+            .video_sekciq p {
+                font-size: 13px;
+                margin-bottom: 10px;
+            }
+
+        .video_buton {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #ff0000, #b80000);
+            color: #fff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .video_buton:hover {
+                transform: scale(1.05);
+            }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: rgba(245,245,245,0.95);
+            margin-top: 40px;
+        }
+
+        .footer_container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 25px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .footer h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #444;
+            font-size: 13px;
+        }
+
+            .footer a:hover {
+                color: #007bff;
+            }
+
+        .footer_bottom {
+            text-align: center;
+            font-size: 12px;
+            padding: 10px;
+            border-top: 1px solid #ddd;
+        }
+
+        @media(max-width:700px) {
+            .forma_kontakt {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="shapka">
+        <div class="logo_tekst">VW Golf BG</div>
+        <ul class="glavno_menu">
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="golf1.html">Golf модели</a></li>
+            <li><a href="kontakt.html">Контакт</a></li>
+        </ul>
+    </div>
+
+    <div class="kontakt_stranica">
+        <h1>Свържи се с нас</h1>
+        <p>Фенска страница за Volkswagen Golf. Пиши ни!</p>
+
+        <form class="forma_kontakt">
+            <div>
+                <label>Име</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Имейл</label>
+                <input type="email">
+            </div>
+            <div>
+                <label>Любим Golf</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Тема</label>
+                <input type="text">
+            </div>
+            <div style="grid-column:1/-1;">
+                <label>Съобщение</label>
+                <textarea></textarea>
+            </div>
+            <button>Изпрати</button>
+        </form>
+
+        <div class="video_sekciq">
+            <h2>🎥 Видео за Volkswagen Golf</h2>
+            <p>Историята на Golf от Mk1 до Mk8</p>
+            <a class="video_buton"
+               href="https://www.youtube.com/watch?v=hl77OC7ak3k"
+               target="_blank">
+                Гледай в YouTube
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer_container">
+            <div>
+                <h3>VW Golf BG</h3>
+                <p>Всички поколения Golf на едно място</p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <a href="index.html">Начало</a><br>
+                <a href="kontakt.html">Контакт</a>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            © 2025 VW Golf BG
+        </div>
+    </footer>
+
+</body>
+</html>

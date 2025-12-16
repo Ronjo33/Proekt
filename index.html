@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>VW Golf BG</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+
+        /* ====== HEADER ====== */
+        .shapka {
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo_tekst {
+            font-weight: bold;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        .glavno_menu {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+            align-items: center;
+        }
+
+            .glavno_menu li {
+                position: relative;
+            }
+
+            .glavno_menu a {
+                text-decoration: none;
+                color: #333;
+                font-size: 14px;
+                padding: 6px 6px;
+                border-radius: 4px;
+            }
+
+                .glavno_menu a:hover {
+                    background: #f2f2f2;
+                }
+
+        .padashto {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            list-style: none;
+            min-width: 150px;
+            padding: 6px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,.06);
+        }
+
+            .padashto li a {
+                display: block;
+                padding: 6px 12px;
+                font-size: 13px;
+                white-space: nowrap;
+            }
+
+        .glavno_menu li:hover .padashto {
+            display: block;
+        }
+
+        /* ===== HERO ===== */
+        .hero_glavno {
+            max-width: 1100px;
+            margin: 20px auto 30px;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .hero_text {
+            flex: 1 1 260px;
+        }
+
+            .hero_text h1 {
+                font-size: 26px;
+                margin-bottom: 10px;
+            }
+
+            .hero_text p {
+                font-size: 14px;
+                line-height: 1.6;
+                margin-bottom: 8px;
+            }
+
+        .hero_kopche {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            background: #007bff;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+            .hero_kopche:hover {
+                background: #005fcc;
+            }
+
+        .hero_snimka {
+            flex: 1 1 260px;
+        }
+
+            .hero_snimka img {
+                width: 100%;
+                border-radius: 10px;
+                border: 1px solid #ddd;
+            }
+
+        /* ===== КАРТИ С ГОЛФОВЕ ===== */
+        .sekciq_golfove {
+            max-width: 1100px;
+            margin: 0 auto 30px;
+            padding: 0 20px;
+        }
+
+            .sekciq_golfove h2 {
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+
+        .sekciq_golfove_opis {
+            font-size: 13px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .kutiiki_spisak {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 16px;
+        }
+
+        .kutiika_golf {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            background: #fafafa;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+            .kutiika_golf img {
+                width: 100%;
+                height: 140px;
+                object-fit: cover;
+                border-radius: 7px;
+                margin-bottom: 8px;
+            }
+
+            .kutiika_golf h3 {
+                font-size: 16px;
+                margin-bottom: 6px;
+            }
+
+            .kutiika_golf p {
+                font-size: 13px;
+                line-height: 1.5;
+                margin-bottom: 6px;
+            }
+
+            .kutiika_golf a {
+                margin-top: auto;
+                font-size: 13px;
+                color: #007bff;
+                text-decoration: none;
+            }
+
+                .kutiika_golf a:hover {
+                    text-decoration: underline;
+                }
+
+        /* ===== R / GTI ===== */
+        .sekciq_r {
+            max-width: 1100px;
+            margin: 0 auto 30px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+            gap: 18px;
+        }
+
+            .sekciq_r img {
+                width: 100%;
+                border-radius: 10px;
+                border: 1px solid #ddd;
+            }
+
+            .sekciq_r h2 {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+
+            .sekciq_r p {
+                font-size: 13px;
+                line-height: 1.6;
+                margin-bottom: 6px;
+            }
+
+            .sekciq_r ul {
+                margin-left: 16px;
+                font-size: 13px;
+                line-height: 1.6;
+            }
+
+        /* ===== КОНТАКТ ===== */
+        .sekciq_kontakt {
+            max-width: 1100px;
+            margin: 0 auto 40px;
+            padding: 20px;
+            background: #f7f9ff;
+            border: 1px solid #d6e4ff;
+            border-radius: 12px;
+        }
+
+            .sekciq_kontakt h2 {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+
+            .sekciq_kontakt p {
+                font-size: 13px;
+                margin-bottom: 10px;
+            }
+
+        .forma_kontakt {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .forma_kонтакт_kolelo { /* нарочно тъп клас, не го ползвам :) */
+        }
+
+        .forma_kontakt label {
+            font-size: 13px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .forma_kontakt input,
+        .forma_kontakt textarea {
+            width: 100%;
+            padding: 7px 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 13px;
+        }
+
+        .forma_kontakt textarea {
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .forma_kontakt button {
+            grid-column: 1 / -1;
+            margin-top: 8px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: none;
+            background: #007bff;
+            color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+            .forma_kontakt button:hover {
+                background: #005fcc;
+            }
+
+        @media (max-width:700px) {
+            .sekciq_r {
+                grid-template-columns: 1fr;
+            }
+
+            .forma_kontakt {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #f5f5f5;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+
+        .footer_container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 25px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .footer h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .footer p,
+        .footer a {
+            font-size: 13px;
+            color: #444;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+            .footer a:hover {
+                color: #007bff;
+                text-decoration: underline;
+            }
+
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+            .footer ul li {
+                margin-bottom: 4px;
+            }
+
+        .footer_bottom {
+            text-align: center;
+            padding: 10px 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="shapka">
+        <div class="logo_tekst">VW Golf BG</div>
+        <ul class="glavno_menu">
+            <li><a href="index.html">Начало</a></li>
+            <li>
+                <a href="#">Голф модели</a>
+                <ul class="padashto">
+                    <li><a href="golf1.html">Golf 1</a></li>
+                    <li><a href="golf2.html">Golf 2</a></li>
+                    <li><a href="golf3.html">Golf 3</a></li>
+                    <li><a href="golf4.html">Golf 4</a></li>
+                    <li><a href="golf5.html">Golf 5</a></li>
+                    <li><a href="golf6.html">Golf 6</a></li>
+                    <li><a href="golf7.html">Golf 7</a></li>
+                    <li><a href="golf8.html">Golf 8</a></li>
+                </ul>
+            </li>
+            <li><a href="kontakt.html">Контакт</a></li>
+        </ul>
+    </div>
+
+    <div class="hero_glavno">
+        <div class="hero_text">
+            <h1>Всички поколения Volkswagen Golf на едно място</h1>
+            <p>
+                От първата кутия от 70-те до дигиталния Golf 8 – тук са събрани
+                основните неща за всяка генерация: двигатели, варианти, R и GTI версии.
+            </p>
+            <p>
+                Сайтът е направен по-скоро като фенска страничка, не като официален каталог,
+                затова информацията е по-обобщена и на човешки език.
+            </p>
+            <a class="hero_kopche" href="golf1.html">Започни от Golf 1</a>
+        </div>
+        <div class="hero_snimka">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/960px-2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+                 alt="Volkswagen Golf 8">
+        </div>
+    </div>
+
+    <div class="sekciq_golfove">
+        <h2>Поколения Golf</h2>
+        <p class="sekciq_golfove_opis">
+            Всяка карта долу е линк към отделна страница. Там има малко история,
+            типични двигатели, какви варианти има (хечбек, комби, кабрио),
+            плюс по-интересните GTI / R / R32 версии.
+        </p>
+
+        <div class="kutiiki_spisak">
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/VW_Golf_1.jpg/960px-VW_Golf_1.jpg"
+                     alt="VW Golf 1">
+                <h3>Golf 1 (Mk1)</h3>
+                <p>
+                    Първият Golf – квадратен, лек и вече с предно предаване.
+                    Дава началото на GTI.
+                </p>
+                <a href="golf1.html">Към страницата за Golf 1</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/VW_Golf_II_front_20080206.jpg/960px-VW_Golf_II_front_20080206.jpg"
+                     alt="VW Golf 2">
+                <h3>Golf 2 (Mk2)</h3>
+                <p>По-здрав и по-голям, с GTI 8v/16v, дизели и дори Syncro 4x4.</p>
+                <a href="golf2.html">Към страницата за Golf 2</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Volkswagen_Golf_Mk3_5_Door.JPG/960px-Volkswagen_Golf_Mk3_5_Door.JPG"
+                     alt="VW Golf 3">
+                <h3>Golf 3 (Mk3)</h3>
+                <p>
+                    Първият Golf с повече внимание към безопасност – въздушни възглавници,
+                    ABS, TDI мотори.
+                </p>
+                <a href="golf3.html">Към страницата за Golf 3</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/VW_Golf_IV_R32_20090916_front.jpg/960px-VW_Golf_IV_R32_20090916_front.jpg"
+                     alt="VW Golf 4 R32">
+                <h3>Golf 4 (Mk4)</h3>
+                <p>По-масивен и качествен на вътре. Тук се появява R32 с 3.2 VR6 и 4Motion.</p>
+                <a href="golf4.html">Към страницата за Golf 4</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Volkswagen_Golf_Mk5_front_20081027.jpg/960px-Volkswagen_Golf_Mk5_front_20081027.jpg"
+                     alt="VW Golf 5">
+                <h3>Golf 5 (Mk5)</h3>
+                <p>Ново шаси, по-добро окачване и силни турбо бензини. Има и второ R32.</p>
+                <a href="golf5.html">Към страницата за Golf 5</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Volkswagen_Golf_MK6.jpg/960px-Volkswagen_Golf_MK6.jpg"
+                     alt="VW Golf 6">
+                <h3>Golf 6 (Mk6)</h3>
+                <p>Фейслифт на 5-ца с по-добра изработка, TSI мотори и първия Golf R 2.0 TSI.</p>
+                <a href="golf6.html">Към страницата за Golf 6</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/VOLKSWAGEN_GOLF_%28Mk7%2C_Typ_5G%29_China_%2857%29.jpg/960px-VOLKSWAGEN_GOLF_%28Mk7%2C_Typ_5G%29_China_%2857%29.jpg"
+                     alt="VW Golf 7">
+                <h3>Golf 7 (Mk7)</h3>
+                <p>Модерната класика – MQB платформа, силни GTI и много стабилен Golf R.</p>
+                <a href="golf7.html">Към страницата за Golf 7</a>
+            </div>
+
+            <div class="kutiika_golf">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/960px-2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+                     alt="VW Golf 8">
+                <h3>Golf 8 (Mk8)</h3>
+                <p>
+                    Последното поколение – по-дигитален интериор, mild-hybrid мотори и
+                    нови GTI / R версии.
+                </p>
+                <a href="golf8.html">Към страницата за Golf 8</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="sekciq_r">
+        <div>
+            <h2>GTI, R и R32 – Върхови Модели</h2>
+            <p>
+                Почти всяко поколение има спортна версия – първо GTI,
+                после R32 и накрая Golf R. Те се отличават с по-силни мотори,
+                по-твърдо окачване и спирачки, по-агресивен външен вид и
+                спортен салон.
+            </p>
+            <ul>
+                <li><strong>GTI</strong> – леки турбо мотори, предно предаване, много добър баланс.</li>
+                <li><strong>R32</strong> – Golf 4 и 5 с 3.2 VR6, 4Motion и легендарен звук.</li>
+                <li><strong>Golf R</strong> – 2.0 TSI, 4Motion, често над 300 к.с. и launch control.</li>
+            </ul>
+            <p>За всяка генерация има отделна секция за тези версии в нейната страница.</p>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Volkswagen_Golf_GTI_V.jpg/960px-Volkswagen_Golf_GTI_V.jpg"
+                 alt="VW Golf GTI">
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer_container">
+
+            <div>
+                <h3>VW Golf BG</h3>
+                <p>
+                    Страница за всички поколения голф
+                    Volkswagen Golf – от Mk1 до Mk8.
+                </p>
+            </div>
+
+            <div>
+                <h3>Поколения</h3>
+                <ul>
+                    <li><a href="golf1.html">Golf 1</a></li>
+                    <li><a href="golf2.html">Golf 2</a></li>
+                    <li><a href="golf3.html">Golf 3</a></li>
+                    <li><a href="golf4.html">Golf 4</a></li>
+                    <li><a href="golf5.html">Golf 5</a></li>
+                    <li><a href="golf6.html">Golf 6</a></li>
+                    <li><a href="golf7.html">Golf 7</a></li>
+                    <li><a href="golf8.html">Golf 8</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Начало</a></li>
+                    <li><a href="kontakt.html">Контакт</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer_bottom">
+            © 2025 VW Golf BG
+        </div>
+    </footer>
+
+</body>
+</html>
